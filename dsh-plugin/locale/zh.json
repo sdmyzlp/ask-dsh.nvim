@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "从 Neovim 向 DSH 提问",
+    "description": "增加一个带令牌保护的本地回环接口，让配套的 ask-dsh.nvim 插件把问题、文件路径和行号作为普通用户消息提交到选定的 DSH 会话。DSH 会自行读取文件，不会发送源代码。回答仍显示在 DSH 的聊天窗口中。需要 Neovim 插件，并通过 :ConnectDSH 选择会话；不会增加 DSH 界面。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ask DSH from Neovim",
+    "description": "Adds a token-protected loopback endpoint that lets the companion ask-dsh.nvim plugin submit a normal user prompt—a question, file path, and line range—to a chosen DSH session. DSH reads the file itself; no source text is sent. The answer stays in DSH's normal chat window. Requires the Neovim plugin and a session chosen with :ConnectDSH; no DSH UI is added."
+  }
+}
